@@ -1,0 +1,7 @@
+/* Cloudflare Pages 安全响应头 */
+/* 根路径与全部资源 */
+/*
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+*/
